@@ -1,0 +1,13 @@
+name = "zprobe2"
+description = "Probe for small dnodes"
+version = "0.1.0-dev"
+
+authors = ["Texoid"]
+maintainers = ["Texoid <example@example.com>"]
+maintainers-logins = ["github-username"]
+licenses = "GPL-3.0-or-later"
+website = ""
+tags = []
+
+[[depends-on]]
+gnatcoll = "^25.0.0"
